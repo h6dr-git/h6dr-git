@@ -3,16 +3,14 @@
 ![header](https://capsule-render.vercel.app/api?type=waving&color=0:111827,100:2563eb&height=170&section=header&text=Sangwook%20Park&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=%EB%B0%95%EC%83%81%EC%9A%B1%20%C2%B7%20%EA%B2%BD%EC%A0%9C%ED%95%99%20%C3%97%20%EB%8D%B0%EC%9D%B4%ED%84%B0%C2%B7AI&descSize=18&descAlignY=58&animation=fadeIn)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sangwook%20Park-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/sangwook-park-khu/)
-[![GitHub](https://img.shields.io/badge/GitHub-h6dr--git-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/h6dr-git)
 
 </div>
 
 ## 👋 소개
 
-경희대학교 경제학과 | 서울대학교 빅데이터 핀테크 AI 고급 전문가 과정 14기 (2026-10 ~ 2027-05)
+경희대 경제학과 · 서울대 빅데이터 핀테크 AI 고급 전문가 과정 14기
 
-AI와 문제를 정리하고 조사를 맡긴 뒤 방향은 직접 정합니다. 실행은 AI에 맡기되 결과는 직접 검증합니다.
-금융·핀테크 쪽 데이터·AI 일을 목표로 하고 있고, 여기 있는 저장소는 그 과정에서 만든 것들입니다 — 코드는 대부분 AI 코딩 도구가 썼고, 무엇을 만들지·어디까지 공개할지·맞는지 확인하는 일은 제가 했습니다.
+금융·핀테크 데이터 분야에 관심이 있습니다. 아래 프로젝트는 AI 코딩 도구로 만들었고, 기획과 검증은 직접 했습니다.
 
 ## 🛠 Tech Stack
 
@@ -45,13 +43,12 @@ AI와 문제를 정리하고 조사를 맡긴 뒤 방향은 직접 정합니다.
 
 ## 📌 프로젝트
 
-| 저장소 | 무엇 | 언제 |
+| 저장소 | 내용 | 시기 |
 |---|---|---|
-| [improvement-verdict](https://github.com/h6dr-git/improvement-verdict) | AI 워크플로우 수정 전/후의 통과·실패 결과만으로 개선·개악·차이 없음·아직 모름을 판정하는 Codex 플러그인 — AX 인재전쟁 1기 예선작(본선 진출) | 2026-07 |
-| [geojilog](https://github.com/h6dr-git/geojilog) | 아낀 돈을 '수익'으로 적는 가계부 웹앱 — React 19 · tRPC · Gemini. 2026-06 공개, 07 운영 종료 | 2026-06 |
-| partner-shop-survival | 공공 인허가 데이터로 본 학생회 제휴 가게 생존 분석 — 2026 데이터+AI 혁신 챌린지 출품작 (결과 발표 뒤 공개) | 2026-10 |
-| [claude-pace](https://github.com/h6dr-git/claude-pace) | Claude·Codex 구독 한도(5시간·주간)·리셋·소진 페이스를 보여 주는 macOS 메뉴바 앱 — Swift · 공식 CLI만 사용 | 2026-08 |
-| [dopamine](https://github.com/h6dr-git/dopamine) | 뚜껑을 닫아도 맥이 안 잠드는 macOS 메뉴바 토글 — Swift · 배터리로도 유지, 끄면 평소 잠자기로 원복 | 2026-09 |
+| [improvement-verdict](https://github.com/h6dr-git/improvement-verdict) | AI 워크플로우 수정 전후 결과로 개선 여부를 판정하는 Codex 플러그인. AX 인재전쟁 1기 본선 진출 | 2026-07 |
+| [geojilog](https://github.com/h6dr-git/geojilog) | 아낀 돈을 수익으로 기록하는 가계부 웹앱 (운영 종료) | 2026-06 |
+| [claude-pace](https://github.com/h6dr-git/claude-pace) | Claude·Codex 사용량 한도를 보여 주는 macOS 메뉴바 앱 | 2026-08 |
+| [dopamine](https://github.com/h6dr-git/dopamine) | 뚜껑을 닫아도 맥이 잠들지 않게 하는 macOS 메뉴바 앱 | 2026-09 |
 
 ## 📊 GitHub Stats
 
@@ -67,7 +64,3 @@ AI와 문제를 정리하고 조사를 맡긴 뒤 방향은 직접 정합니다.
 </picture>
 
 </div>
-
-## 📫 연락
-
-[LinkedIn — Sangwook Park](https://www.linkedin.com/in/sangwook-park-khu/)
